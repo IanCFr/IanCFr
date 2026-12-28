@@ -43,3 +43,4 @@ Desenvolvo em várias linguagens e escolho a stack pelo problema — não o cont
 
 - 🌐 [destra.tec.br](https://destra.tec.br)
 - 📧 iancf.dev@gmail.com
+- 📧 ian.cf@outlook.com
